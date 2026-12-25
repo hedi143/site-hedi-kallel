@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | Hedi Kallel</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <a class="brand" href="index.html">Hedi Kallel</a>
+        <button id="menu" aria-expanded="false">Menu</button>
+        <nav><a href="index.html">Accueil</a><a href="parcours.html">Parcours</a><a
+                href="competences.html">Compétences</a><a href="experiences.html">Stages</a><a
+                href="certificats.html">Certificats</a><a href="evenements.html">Évènements</a><a
+                href="matieres.html">Matières et projets</a><a href="passions.html">Passions</a><a
+                href="quizz.html">Quiz</a><a href="temoignage.html">Témoignage IIT</a><a href="contact.html"
+                aria-current="page">Contact</a></nav>
+    </header>
+    <main>
+        <div class="band">
+            <h1>Contact</h1>
+            <p>Écrivez-moi, je vous répondrai par email.</p>
+        </div>
+        <section>
+            <h2>Envoyer un message</h2>
+            <form id="contact"><label for="nom">Nom</label><input id="nom" required><label for="email">Votre
+                    email</label><input id="email" type="email" required><label for="sujet">Sujet</label><input
+                    id="sujet" required><label for="msg">Message</label><textarea id="msg" rows="6"
+                    required></textarea><button class="btn">Envoyer par email</button>
+                <p id="info" role="status"></p>
+            </form>
+        </section>
+        <section>
+            <h2>Mes comptes</h2>
+            <div class="social"></div>
+        </section>
+    </main>
+    <footer>
+        <address><a href="mailto:kallelhedihedi@gmail.com">kallelhedihedi@gmail.com</a>, Sfax, Tunisie</address>
+        <div class="social"></div>
+        <p>© <time datetime="2026">2026</time> Hedi Kallel</p>
+    </footer>
+    <script src="js/liens.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+
+</html>
